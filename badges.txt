@@ -22,4 +22,5 @@ Toshiro0815
 xyzoom | Owner | -
 vipex_69 | Co-Admin | - | #D400FF>#8D00AA>#67007D
 HugorI00I | Supporter | - | #0013FF>#000B8E>#000865 | oben
-#!zoom-clans ZOOM
+#!zoom-size 60
+#!role-size 60
